@@ -24,6 +24,28 @@ Rules: plain and warm, no hype, no personal loyalty numbers, family by relations
 >
 > #ThePracticalVoyager #TravelPlanning #FamilyTravel #CruiseTips #[PostTopic]
 
+## Trip-story recap (Facebook / Instagram carousel)
+
+> [Where we were and with whom, by relationship, e.g. "a group of 12 family and friends"].
+>
+> [One lesson or surprise from the post, stated plainly.]
+>
+> [One highlight in the author's own words.]
+>
+> [Facebook: link. Instagram: "Link in bio."]
+>
+> #ThePracticalVoyager #FamilyTravel #[Place] #CruiseTips #TravelPlanning
+
+Carousel: three to five photos already on the site, in the order the owner approved. See [examples/social-posted.md](../examples/social-posted.md).
+
+## Overview post (start of a series)
+
+> [Who, where, when, in one sentence.]
+>
+> [How it was planned, in one sentence.]
+>
+> This post is the overview. I'll come back in later posts with more of the days. Link in bio.
+
 ## Question post (any platform)
 
 > [Trip type or decision]: [two options]. Which would you pick, and why?
@@ -42,4 +64,5 @@ Rules: plain and warm, no hype, no personal loyalty numbers, family by relations
 - [ ] No numbers from any loyalty account, no screenshots of accounts or offers
 - [ ] Facts match the published post
 - [ ] Responsible-gambling line on casino-offer content
-- [ ] Owner approved the caption
+- [ ] Owner approved the caption and the photos
+- [ ] Posting once per channel, then check the live post (see [../docs/social-posting.md](../docs/social-posting.md))
