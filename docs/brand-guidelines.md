@@ -27,20 +27,26 @@ Navy "PV" monogram with compass points, inside a thin gold ring on a cream backg
 
 ## Colors
 
-| Role | Approximate color |
+| Role | Color |
 |---|---|
-| Navy (monogram) | `#132B51` |
-| Gold (ring) | `#BA9455` |
-| Cream (background) | `#FDF9EE` |
+| Navy (monogram, headings, footer) | `#0F294E` |
+| Gold (ring, buttons) | `#B8975A` |
+| Cream (page background) | `#FDF9EE` |
+| Sand (borders, soft accents) | `#F0E6D0` |
+| Ink (body text) | `#1A2433` |
 
-These are approximations sampled from the logo, not an official palette.
+Fonts: Literata for headings, Manrope for body text. These are the values used on the live site since December 6, 2026 (see the [site repo](https://github.com/1leescott/practical-voyager-site/blob/main/docs/design.md)). They were sampled from the logo, not issued as an official palette; earlier drafts used slightly different numbers.
 
 ## Social profiles
 
-- X: [@PracticalVoyage](https://x.com/PracticalVoyage)
+- X: [@PracticlVoyager](https://x.com/PracticlVoyager). The missing "a" in "Practical" is intentional; it is the real username
 - Instagram: [@thepracticalvoyager](https://www.instagram.com/thepracticalvoyager)
-- Facebook page: The Practical Voyager (linked from the About page)
+- Facebook page: The Practical Voyager (linked from the header, footer, About and Follow pages)
+
+Byline on posts: "That TPV Guy".
 
 ## Photography
 
-Travel flat-lays and the author's own trip photos. No photos of other people's children and no photos showing booking details, account screens or numbers.
+Travel flat-lays and the author's own trip photos. See [image-rules.md](image-rules.md) for covers, AI-made images, captions and metadata.
+
+ No photos of other people's children and no photos showing booking details, account screens or numbers.

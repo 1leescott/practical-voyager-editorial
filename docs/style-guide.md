@@ -14,6 +14,10 @@ The Practical Voyager: *Smart travel planning for every kind of trip.*
 
 Whatever the trip (Euro, beach, quick getaway, game or concert trip, cruise), the plan starts with the people: what they like, their ages and what they can comfortably do.
 
+## Byline
+
+Posts run under the byline "That TPV Guy". Author archive pages are switched off, so the byline is a name only, not a link to a profile.
+
 ## Facts and sources
 
 - Every general fact (a policy, a price, a rule, a date) gets a source link and the date it was checked, in the post's **Sources** section.
@@ -28,10 +32,20 @@ Whatever the trip (Euro, beach, quick getaway, game or concert trip, cruise), th
 - Refer to family and friends by relationship ("my daughter", "my son", "a friend"), not by name, unless the person has agreed to be named.
 - No booking or confirmation numbers, no home details, no photos of other people's children.
 
+## Images
+
+Cover and photo rules are in [image-rules.md](image-rules.md). In short: trip stories use the author's own photos; explainer posts use a generic cover, never a real trip photo; an AI-made or illustrated image is never presented as the author's actual room, ship or trip.
+
+## Edits and corrections
+
+- When the owner changes a draft, the change wins. Keep a copy of the earlier version before editing a published post.
+- When the owner corrects a style or fact choice, turn it into a general rule here so the next draft gets it right the first time. Examples that became rules: sentence-case titles, "about" for rounded numbers, no real trip photo on an explainer, prices in dollars with an "as of" date.
+
 ## Formatting
 
 - Titles in sentence case, specific, no clickbait. Short slug.
 - Short paragraphs; headings every few paragraphs; lists for steps and costs.
+- Prices in post text are in US dollars. Say so when a post covers a trip priced in another currency, and give the date the price was seen ("Prices as of May 2026").
 - Dollar amounts: say what they include ("taxes and fees only") every time. Use "about" for rounded numbers.
 - Dates: "October 13 through 18, 2025", with the year on first mention.
 - Required footer lines on every post that mentions a casino program: see [compliance-checklist.md](compliance-checklist.md).

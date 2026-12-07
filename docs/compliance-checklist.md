@@ -10,6 +10,8 @@ Run this before anything goes live. Each box must be true.
 - [ ] **Private details left out**: no names of children or private people, no booking numbers, no addresses.
 - [ ] **No affiliate links** unless the Disclosure page has been updated first.
 - [ ] **No promise of a "free cruise"** or of getting the same offer.
+- [ ] **Images follow [image-rules.md](image-rules.md)**: no location data, no AI image presented as the author's own room, ship or trip, no children as the main subject.
+- [ ] **Prices** are in US dollars, say what they include, and carry an "as of" date.
 
 ## Required lines
 
@@ -39,7 +41,7 @@ The site is not a travel agent, financial advisor or gambling advisor. Say "I'm 
 
 ## Email (once the signup goes live)
 
-- [ ] Privacy Policy published and linked under the signup button
+- [ ] Privacy Policy linked under the signup button (the page itself has been published since December 6, 2026)
 - [ ] Postal address set in the email tool's footer
 - [ ] Confirmation (double opt-in) enabled
 - [ ] Unsubscribe link in every email
@@ -50,3 +52,5 @@ The site is not a travel agent, financial advisor or gambling advisor. Say "I'm 
 - [ ] Instagram: five hashtags at most
 - [ ] "Please gamble responsibly." on any caption about casino offers
 - [ ] No screenshots of account pages, offers or numbers
+- [ ] Each channel posted once, only after the owner's own-words OK (see [social-posting.md](social-posting.md))
+- [ ] Alt text added to each image
