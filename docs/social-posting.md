@@ -36,3 +36,11 @@ See [examples/social-posted.md](../examples/social-posted.md) for two captions t
 ## Not done yet
 
 - Promo posts for some published posts are drafted but not posted; they wait for the owner's go-ahead.
+
+## December 2026 additions
+
+- **Announce every newly published post.** When the owner approves publishing a blog post, also draft an Instagram post, a Facebook post and an X post announcing it. Drafts only; plain URLs only, never Markdown links (December 12, 2026).
+- **Instagram search.** Work natural phrases that cruisers and travellers search for into Instagram captions, while keeping five hashtags at most and plain URLs (December 13, 2026).
+- **Facebook promos are multi-photo posts** by default, because photo posts outperformed single link-preview posts. Put the blog URL in the text as a plain URL (December 13, 2026).
+- **Instagram caption links are not clickable.** End each Instagram caption with "Link in bio" plus the plain URL for anyone who wants to copy it. Facebook links work as usual (December 14, 2026).
+- **Facebook hook posts.** A single-question opening that is answered before the link, with a standalone practical takeaway, worked well in December tests (December 21, 2026).

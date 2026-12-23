@@ -37,3 +37,8 @@ Research  ->  Write  ->  Fact-check  ->  Owner approval  ->  Publish
 2. Make the smallest change that does the job.
 3. Re-check the live page, then refresh the Markdown backup.
 4. Record what changed, when, and on whose word.
+
+## December 2026 additions
+
+- **Batch the owner's edits.** Collect all of the owner's edits into one round before the next fact-check, instead of re-checking after each individual edit (December 15, 2026).
+- **Outside research tools.** Substantial research can be run in another AI research tool from a prepared prompt. Its output is treated as input only: the researcher spot-checks the sources, adds questions for the author where only the author can answer, and the draft still goes through writing, fact-checking and owner approval as usual (December 15, 2026).

@@ -15,7 +15,7 @@ The editorial playbook behind [thepracticalvoyager.com](https://thepracticalvoya
 | [`docs/content-calendar-structure.md`](docs/content-calendar-structure.md) | How the calendar is organized, with a [CSV template](templates/content-calendar.csv) |
 | [`templates/`](templates/) | Post template, social caption templates, signup-box copy |
 | [`examples/`](examples/) | Social captions that were actually posted |
-| [`research/`](research/) | Sourced, dated research notes on casino cruise offers, programs, cabins, port days, taxes and fees, and teens onboard |
+| [`research/`](research/) | Sourced, dated research notes on casino cruise offers, programs, cabins, port days, taxes and fees, and teens onboard, plus source lists for the December embarkation, Florence, giveaway, Santorini, Ephesus and Mykonos posts |
 | [`brand/`](brand/) | Logo and Facebook cover images |
 
 ## The short version of the rules

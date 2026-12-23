@@ -20,7 +20,7 @@ Last updated: December 7, 2026. These rules apply to every image on the site and
 ## Photos of real trips
 
 - Strip location (GPS) and camera data from every file **before** it is uploaded anywhere. Keep the original private.
-- Do not publish photos where a child's face is the main subject. Adults who are not looking at the camera are fine once the author has picked the photo.
+- Photos with faces may be used, including family photos; the owner flags any photo to leave out (updated December 15, 2026; earlier guidance avoided photos where a child's face was the main subject). Never name children or companions in captions or alt text, and strip photo metadata before upload.
 - No photos showing booking details, account screens, offers, numbers, cards or tickets with barcodes.
 - Menu and price photos are fine. Caption them "Prices as of [month year of the trip]" so nobody mistakes an old price for a current one.
 - Add only photos the author has chosen. Do not add a photo just because it is in the album.

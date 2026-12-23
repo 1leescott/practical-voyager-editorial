@@ -59,3 +59,9 @@ Cover and photo rules are in [image-rules.md](image-rules.md). In short: trip st
 | "taxes and fees" | "just pay a little" |
 | "In my experience" | "Everyone knows" / "guaranteed" |
 | "Blue Chip Club" (naming the Celebrity program inside a post) | "Blue Chip" in the site name, logo or branding |
+
+## December 2026 additions
+
+- **Trip and tour stories read as natural, conversational prose.** Use the author's own moments, reactions and sensory details, gathered from the author, rather than a stitched list of facts or a timestamped itinerary recap (December 21, 2026).
+- **Photos with faces** may be used, including family photos; the owner flags any photo to leave out. Still never name children or companions, never publish addresses, and strip photo metadata before upload (December 15, 2026). See [image-rules.md](image-rules.md).
+- **Tour prices in euros** are reported as shown, with the currency named and the date seen.
